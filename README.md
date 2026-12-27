@@ -2,6 +2,28 @@
 
 KiCad schematic concept for an STM32-based biomedical monitoring and triage interface integrating sensor acquisition, communication and alert functions.
 
+---
+
+## Résumé du projet — Français
+
+Projet personnel de conception d'un schéma électronique sous KiCad pour une interface de surveillance biomédicale basée sur un microcontrôleur STM32.
+
+**Compétences techniques mobilisées :**
+
+- Conception de schémas électroniques sous KiCad
+- Interfaçage de capteurs analogiques
+- Filtrage analogique RC
+- Communication I2C et UART
+- Intégration d'interfaces GPIO
+- Interfaçage du module ESP8266
+- Commande de LED et de buzzer
+- Intégration de points de test
+- Vérification des règles électriques (ERC)
+
+Ce projet couvre la conception du schéma électronique et des interfaces matérielles, sans routage ni fabrication de circuit imprimé (PCB).
+
+---
+
 ## Design Overview
 
 The schematic includes:
